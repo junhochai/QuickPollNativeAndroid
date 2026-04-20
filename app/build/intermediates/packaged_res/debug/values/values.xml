@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:ns1="http://schemas.android.com/tools">
+    <color name="black">#000000</color>
+    <color name="white">#FFFFFF</color>
+    <dimen name="vote_button_height">144dp</dimen>
+    <string name="add_option">Add option</string>
+    <string name="admin_button">Admin</string>
+    <string name="admin_heading">Poll Setup</string>
+    <string name="admin_subheading">This version runs entirely on the tablet. Create the poll here, then hand the tablet to participants.</string>
+    <string name="app_name">Quick Poll Native</string>
+    <string name="cancel">Cancel</string>
+    <string name="clear_votes">Clear votes</string>
+    <string name="clear_votes_confirm">Clear</string>
+    <string name="clear_votes_message">This keeps the poll text but resets every vote count back to zero.</string>
+    <string name="clear_votes_title">Clear all votes?</string>
+    <string name="max_options_message">You can use up to 12 options.</string>
+    <string name="min_options_message">At least 2 options are required.</string>
+    <string name="option_hint">Option label</string>
+    <string name="options_heading">Options</string>
+    <string name="participant_button">Vote</string>
+    <string name="poll_saved_message">Poll saved locally on this tablet.</string>
+    <string name="prompt_hint">Prompt or instruction</string>
+    <string name="remove_option">Remove</string>
+    <string name="results_countdown">Returning to the vote screen shortly</string>
+    <string name="results_heading">Vote recorded</string>
+    <string name="save">Save</string>
+    <string name="save_poll">Save poll</string>
+    <string name="selected_badge">My selection</string>
+    <string name="title_hint">Poll title</string>
+    <string name="total_votes_format">Total votes: %1$d</string>
+    <string name="validation_prompt_required">Enter a prompt first.</string>
+    <string name="validation_title_required">Enter a poll title first.</string>
+    <string name="validation_unique_options">Each option needs a unique label.</string>
+    <string name="vote_count_format">%1$d votes</string>
+    <string name="vote_percent_format">%1$.1f%%</string>
+    <string name="votes_cleared_message">All votes were cleared.</string>
+    <style name="Theme.QuickPollNativeAndroid" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="android:statusBarColor">@android:color/black</item>
+        <item name="android:navigationBarColor">@android:color/black</item>
+        <item name="android:windowBackground">@android:color/black</item>
+        <item name="android:windowFullscreen">true</item>
+        <item name="android:forceDarkAllowed" ns1:targetApi="q">false</item>
+    </style>
+</resources>

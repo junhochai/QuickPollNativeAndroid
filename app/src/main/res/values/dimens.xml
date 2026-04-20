@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="vote_button_height">144dp</dimen>
+    <dimen name="vote_button_min_height">180dp</dimen>
+    <dimen name="participant_horizontal_padding">24dp</dimen>
+    <dimen name="vote_card_gap">24dp</dimen>
+</resources>

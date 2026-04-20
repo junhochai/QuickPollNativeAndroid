@@ -1,0 +1,288 @@
+-- Merging decision tree log ---
+manifest
+ADDED from /Users/junho/Documents/Project/quick-poll-pipeline/QuickPollNativeAndroid/app/src/main/AndroidManifest.xml:2:1-24:12
+INJECTED from /Users/junho/Documents/Project/quick-poll-pipeline/QuickPollNativeAndroid/app/src/main/AndroidManifest.xml:2:1-24:12
+INJECTED from /Users/junho/Documents/Project/quick-poll-pipeline/QuickPollNativeAndroid/app/src/main/AndroidManifest.xml:2:1-24:12
+INJECTED from /Users/junho/Documents/Project/quick-poll-pipeline/QuickPollNativeAndroid/app/src/main/AndroidManifest.xml:2:1-24:12
+MERGED from [com.google.android.material:material:1.11.0] /Users/junho/.gradle/caches/8.13/transforms/971b1c09a4579ccbe1d8521fa938fcb9/transformed/material-1.11.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.appcompat:appcompat-resources:1.6.1] /Users/junho/.gradle/caches/8.13/transforms/2a667fa5160a56fa9b35d4c72afc703d/transformed/appcompat-resources-1.6.1/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.constraintlayout:constraintlayout:2.0.1] /Users/junho/.gradle/caches/8.13/transforms/8bdf20e907fb0d04e95849922fba0ce8/transformed/constraintlayout-2.0.1/AndroidManifest.xml:2:1-11:12
+MERGED from [androidx.appcompat:appcompat:1.6.1] /Users/junho/.gradle/caches/8.13/transforms/d9a4d62ed3515daa505f0eef1dbe1d20/transformed/appcompat-1.6.1/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.emoji2:emoji2-views-helper:1.2.0] /Users/junho/.gradle/caches/8.13/transforms/cd9755ead3b54a1ea3041c9253b93d2f/transformed/emoji2-views-helper-1.2.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.emoji2:emoji2:1.2.0] /Users/junho/.gradle/caches/8.13/transforms/c376007a476340b795b53efd242479e4/transformed/emoji2-1.2.0/AndroidManifest.xml:17:1-35:12
+MERGED from [androidx.viewpager2:viewpager2:1.0.0] /Users/junho/.gradle/caches/8.13/transforms/d7e3020cebfb32e70571e00db8695d18/transformed/viewpager2-1.0.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.fragment:fragment:1.3.6] /Users/junho/.gradle/caches/8.13/transforms/c2ef17c8078ac01507fed8af24daf224/transformed/fragment-1.3.6/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.activity:activity:1.8.0] /Users/junho/.gradle/caches/8.13/transforms/2ba3b891f85dcf81f887383af0f9ca1c/transformed/activity-1.8.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.drawerlayout:drawerlayout:1.1.1] /Users/junho/.gradle/caches/8.13/transforms/665fedd2547f84de950ab1cad3440ca3/transformed/drawerlayout-1.1.1/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.coordinatorlayout:coordinatorlayout:1.1.0] /Users/junho/.gradle/caches/8.13/transforms/fb5c30b805d081f326f94214ad5d10dd/transformed/coordinatorlayout-1.1.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.dynamicanimation:dynamicanimation:1.0.0] /Users/junho/.gradle/caches/8.13/transforms/f7b25d1cf68c76d08a502a28f064c364/transformed/dynamicanimation-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.transition:transition:1.2.0] /Users/junho/.gradle/caches/8.13/transforms/2f9e04008ffce060ed824caa3d2418e2/transformed/transition-1.2.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] /Users/junho/.gradle/caches/8.13/transforms/bf3256e0dd75cf24d0df172690df4c6c/transformed/vectordrawable-animated-1.1.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] /Users/junho/.gradle/caches/8.13/transforms/943eddd62a02a4ba5defc93a587b40dd/transformed/vectordrawable-1.1.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.viewpager:viewpager:1.0.0] /Users/junho/.gradle/caches/8.13/transforms/fad136c4979e7612bbeb191aa8ed045d/transformed/viewpager-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.legacy:legacy-support-core-utils:1.0.0] /Users/junho/.gradle/caches/8.13/transforms/a448e8639db87dfda6843417ca0514cd/transformed/legacy-support-core-utils-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.loader:loader:1.0.0] /Users/junho/.gradle/caches/8.13/transforms/79a1abe27877413d9f4f05b45e339791/transformed/loader-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.recyclerview:recyclerview:1.1.0] /Users/junho/.gradle/caches/8.13/transforms/38856f742cddea6b736a8727200c1fca/transformed/recyclerview-1.1.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.customview:customview:1.1.0] /Users/junho/.gradle/caches/8.13/transforms/ed5c3d19809f46cfcf2b0ff7504a8a46/transformed/customview-1.1.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.core:core:1.12.0] /Users/junho/.gradle/caches/8.13/transforms/cc59198c36d1feb44c908fd4b8dcb2e5/transformed/core-1.12.0/AndroidManifest.xml:17:1-30:12
+MERGED from [androidx.savedstate:savedstate:1.2.1] /Users/junho/.gradle/caches/8.13/transforms/4821b9eca2aaf58e1410ef49f665e19a/transformed/savedstate-1.2.1/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.1] /Users/junho/.gradle/caches/8.13/transforms/8172e110058629ed396ad7d593c385d4/transformed/lifecycle-process-2.6.1/AndroidManifest.xml:17:1-35:12
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.6.1] /Users/junho/.gradle/caches/8.13/transforms/83bd1d852039195fd2e9c0a1e04cd135/transformed/lifecycle-livedata-core-2.6.1/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.6.1] /Users/junho/.gradle/caches/8.13/transforms/ec35183c14b41dfed2964015d542480e/transformed/lifecycle-livedata-2.6.1/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.6.1] /Users/junho/.gradle/caches/8.13/transforms/e4f9a4f23573e86420990ec7ba02fdf5/transformed/lifecycle-viewmodel-2.6.1/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-runtime:2.6.1] /Users/junho/.gradle/caches/8.13/transforms/5a7cce8122a8cb9b046d7c45aa13f0f3/transformed/lifecycle-runtime-2.6.1/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.6.1] /Users/junho/.gradle/caches/8.13/transforms/b83bb018fac19b2b9687da1fdaaf7ac2/transformed/lifecycle-viewmodel-savedstate-2.6.1/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.core:core-ktx:1.12.0] /Users/junho/.gradle/caches/8.13/transforms/044f5291a1ddad19e3795e85f84cc08c/transformed/core-ktx-1.12.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.annotation:annotation-experimental:1.3.0] /Users/junho/.gradle/caches/8.13/transforms/fbf81a9a6b63650751ad75fbf8064854/transformed/annotation-experimental-1.3.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] /Users/junho/.gradle/caches/8.13/transforms/046355469467c2ec54233380093d7f66/transformed/cursoradapter-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.cardview:cardview:1.0.0] /Users/junho/.gradle/caches/8.13/transforms/d0242ab6746384239f97c874f3843fe4/transformed/cardview-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.interpolator:interpolator:1.0.0] /Users/junho/.gradle/caches/8.13/transforms/5f270912eb031d0f2238cbd686aeac9f/transformed/interpolator-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /Users/junho/.gradle/caches/8.13/transforms/81e73dc2f9040309f22dd16ae6175347/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:17:1-27:12
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.0] /Users/junho/.gradle/caches/8.13/transforms/200f5f57ce402ecca8f8c8ac807ff41d/transformed/profileinstaller-1.3.0/AndroidManifest.xml:17:1-55:12
+MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/junho/.gradle/caches/8.13/transforms/9f8e004dd1e851eac277c69904937733/transformed/startup-runtime-1.1.1/AndroidManifest.xml:17:1-33:12
+MERGED from [androidx.tracing:tracing:1.0.0] /Users/junho/.gradle/caches/8.13/transforms/1107ebc330ab85fe64a8fe3bc78bb285/transformed/tracing-1.0.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.arch.core:core-runtime:2.2.0] /Users/junho/.gradle/caches/8.13/transforms/ff0efdb85bdd9745b26ba35f107dabbd/transformed/core-runtime-2.2.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.documentfile:documentfile:1.0.0] /Users/junho/.gradle/caches/8.13/transforms/98df8eaececc5c656414e395e8de5bab/transformed/documentfile-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.localbroadcastmanager:localbroadcastmanager:1.0.0] /Users/junho/.gradle/caches/8.13/transforms/0e54def42befd16565d1036502d9cb55/transformed/localbroadcastmanager-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.print:print:1.0.0] /Users/junho/.gradle/caches/8.13/transforms/f54127fc03024c400c5d74ecc409c797/transformed/print-1.0.0/AndroidManifest.xml:17:1-22:12
+	package
+		INJECTED from /Users/junho/Documents/Project/quick-poll-pipeline/QuickPollNativeAndroid/app/src/main/AndroidManifest.xml
+	android:versionName
+		INJECTED from /Users/junho/Documents/Project/quick-poll-pipeline/QuickPollNativeAndroid/app/src/main/AndroidManifest.xml
+	android:versionCode
+		INJECTED from /Users/junho/Documents/Project/quick-poll-pipeline/QuickPollNativeAndroid/app/src/main/AndroidManifest.xml
+	xmlns:android
+		ADDED from /Users/junho/Documents/Project/quick-poll-pipeline/QuickPollNativeAndroid/app/src/main/AndroidManifest.xml:2:11-69
+application
+ADDED from /Users/junho/Documents/Project/quick-poll-pipeline/QuickPollNativeAndroid/app/src/main/AndroidManifest.xml:4:5-22:19
+INJECTED from /Users/junho/Documents/Project/quick-poll-pipeline/QuickPollNativeAndroid/app/src/main/AndroidManifest.xml:4:5-22:19
+MERGED from [com.google.android.material:material:1.11.0] /Users/junho/.gradle/caches/8.13/transforms/971b1c09a4579ccbe1d8521fa938fcb9/transformed/material-1.11.0/AndroidManifest.xml:22:5-20
+MERGED from [com.google.android.material:material:1.11.0] /Users/junho/.gradle/caches/8.13/transforms/971b1c09a4579ccbe1d8521fa938fcb9/transformed/material-1.11.0/AndroidManifest.xml:22:5-20
+MERGED from [androidx.constraintlayout:constraintlayout:2.0.1] /Users/junho/.gradle/caches/8.13/transforms/8bdf20e907fb0d04e95849922fba0ce8/transformed/constraintlayout-2.0.1/AndroidManifest.xml:9:5-20
+MERGED from [androidx.constraintlayout:constraintlayout:2.0.1] /Users/junho/.gradle/caches/8.13/transforms/8bdf20e907fb0d04e95849922fba0ce8/transformed/constraintlayout-2.0.1/AndroidManifest.xml:9:5-20
+MERGED from [androidx.emoji2:emoji2:1.2.0] /Users/junho/.gradle/caches/8.13/transforms/c376007a476340b795b53efd242479e4/transformed/emoji2-1.2.0/AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.emoji2:emoji2:1.2.0] /Users/junho/.gradle/caches/8.13/transforms/c376007a476340b795b53efd242479e4/transformed/emoji2-1.2.0/AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.core:core:1.12.0] /Users/junho/.gradle/caches/8.13/transforms/cc59198c36d1feb44c908fd4b8dcb2e5/transformed/core-1.12.0/AndroidManifest.xml:28:5-89
+MERGED from [androidx.core:core:1.12.0] /Users/junho/.gradle/caches/8.13/transforms/cc59198c36d1feb44c908fd4b8dcb2e5/transformed/core-1.12.0/AndroidManifest.xml:28:5-89
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.1] /Users/junho/.gradle/caches/8.13/transforms/8172e110058629ed396ad7d593c385d4/transformed/lifecycle-process-2.6.1/AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.1] /Users/junho/.gradle/caches/8.13/transforms/8172e110058629ed396ad7d593c385d4/transformed/lifecycle-process-2.6.1/AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /Users/junho/.gradle/caches/8.13/transforms/81e73dc2f9040309f22dd16ae6175347/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:24:5-25:19
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /Users/junho/.gradle/caches/8.13/transforms/81e73dc2f9040309f22dd16ae6175347/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:24:5-25:19
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.0] /Users/junho/.gradle/caches/8.13/transforms/200f5f57ce402ecca8f8c8ac807ff41d/transformed/profileinstaller-1.3.0/AndroidManifest.xml:23:5-53:19
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.0] /Users/junho/.gradle/caches/8.13/transforms/200f5f57ce402ecca8f8c8ac807ff41d/transformed/profileinstaller-1.3.0/AndroidManifest.xml:23:5-53:19
+MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/junho/.gradle/caches/8.13/transforms/9f8e004dd1e851eac277c69904937733/transformed/startup-runtime-1.1.1/AndroidManifest.xml:25:5-31:19
+MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/junho/.gradle/caches/8.13/transforms/9f8e004dd1e851eac277c69904937733/transformed/startup-runtime-1.1.1/AndroidManifest.xml:25:5-31:19
+	android:extractNativeLibs
+		INJECTED from /Users/junho/Documents/Project/quick-poll-pipeline/QuickPollNativeAndroid/app/src/main/AndroidManifest.xml
+	android:appComponentFactory
+		ADDED from [androidx.core:core:1.12.0] /Users/junho/.gradle/caches/8.13/transforms/cc59198c36d1feb44c908fd4b8dcb2e5/transformed/core-1.12.0/AndroidManifest.xml:28:18-86
+	android:supportsRtl
+		ADDED from /Users/junho/Documents/Project/quick-poll-pipeline/QuickPollNativeAndroid/app/src/main/AndroidManifest.xml:7:9-35
+	android:label
+		ADDED from /Users/junho/Documents/Project/quick-poll-pipeline/QuickPollNativeAndroid/app/src/main/AndroidManifest.xml:6:9-41
+	android:allowBackup
+		ADDED from /Users/junho/Documents/Project/quick-poll-pipeline/QuickPollNativeAndroid/app/src/main/AndroidManifest.xml:5:9-35
+	android:theme
+		ADDED from /Users/junho/Documents/Project/quick-poll-pipeline/QuickPollNativeAndroid/app/src/main/AndroidManifest.xml:8:9-60
+activity#com.local.quickpollnative.MainActivity
+ADDED from /Users/junho/Documents/Project/quick-poll-pipeline/QuickPollNativeAndroid/app/src/main/AndroidManifest.xml:10:9-21:20
+	android:screenOrientation
+		ADDED from /Users/junho/Documents/Project/quick-poll-pipeline/QuickPollNativeAndroid/app/src/main/AndroidManifest.xml:15:13-49
+	android:launchMode
+		ADDED from /Users/junho/Documents/Project/quick-poll-pipeline/QuickPollNativeAndroid/app/src/main/AndroidManifest.xml:14:13-44
+	android:exported
+		ADDED from /Users/junho/Documents/Project/quick-poll-pipeline/QuickPollNativeAndroid/app/src/main/AndroidManifest.xml:13:13-36
+	android:configChanges
+		ADDED from /Users/junho/Documents/Project/quick-poll-pipeline/QuickPollNativeAndroid/app/src/main/AndroidManifest.xml:12:13-122
+	android:name
+		ADDED from /Users/junho/Documents/Project/quick-poll-pipeline/QuickPollNativeAndroid/app/src/main/AndroidManifest.xml:11:13-41
+intent-filter#action:name:android.intent.action.MAIN+category:name:android.intent.category.LAUNCHER
+ADDED from /Users/junho/Documents/Project/quick-poll-pipeline/QuickPollNativeAndroid/app/src/main/AndroidManifest.xml:16:13-20:29
+action#android.intent.action.MAIN
+ADDED from /Users/junho/Documents/Project/quick-poll-pipeline/QuickPollNativeAndroid/app/src/main/AndroidManifest.xml:17:17-69
+	android:name
+		ADDED from /Users/junho/Documents/Project/quick-poll-pipeline/QuickPollNativeAndroid/app/src/main/AndroidManifest.xml:17:25-66
+category#android.intent.category.LAUNCHER
+ADDED from /Users/junho/Documents/Project/quick-poll-pipeline/QuickPollNativeAndroid/app/src/main/AndroidManifest.xml:19:17-77
+	android:name
+		ADDED from /Users/junho/Documents/Project/quick-poll-pipeline/QuickPollNativeAndroid/app/src/main/AndroidManifest.xml:19:27-74
+uses-sdk
+INJECTED from /Users/junho/Documents/Project/quick-poll-pipeline/QuickPollNativeAndroid/app/src/main/AndroidManifest.xml reason: use-sdk injection requested
+INJECTED from /Users/junho/Documents/Project/quick-poll-pipeline/QuickPollNativeAndroid/app/src/main/AndroidManifest.xml
+INJECTED from /Users/junho/Documents/Project/quick-poll-pipeline/QuickPollNativeAndroid/app/src/main/AndroidManifest.xml
+MERGED from [com.google.android.material:material:1.11.0] /Users/junho/.gradle/caches/8.13/transforms/971b1c09a4579ccbe1d8521fa938fcb9/transformed/material-1.11.0/AndroidManifest.xml:20:5-44
+MERGED from [com.google.android.material:material:1.11.0] /Users/junho/.gradle/caches/8.13/transforms/971b1c09a4579ccbe1d8521fa938fcb9/transformed/material-1.11.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.appcompat:appcompat-resources:1.6.1] /Users/junho/.gradle/caches/8.13/transforms/2a667fa5160a56fa9b35d4c72afc703d/transformed/appcompat-resources-1.6.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.appcompat:appcompat-resources:1.6.1] /Users/junho/.gradle/caches/8.13/transforms/2a667fa5160a56fa9b35d4c72afc703d/transformed/appcompat-resources-1.6.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.constraintlayout:constraintlayout:2.0.1] /Users/junho/.gradle/caches/8.13/transforms/8bdf20e907fb0d04e95849922fba0ce8/transformed/constraintlayout-2.0.1/AndroidManifest.xml:5:5-7:41
+MERGED from [androidx.constraintlayout:constraintlayout:2.0.1] /Users/junho/.gradle/caches/8.13/transforms/8bdf20e907fb0d04e95849922fba0ce8/transformed/constraintlayout-2.0.1/AndroidManifest.xml:5:5-7:41
+MERGED from [androidx.appcompat:appcompat:1.6.1] /Users/junho/.gradle/caches/8.13/transforms/d9a4d62ed3515daa505f0eef1dbe1d20/transformed/appcompat-1.6.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.appcompat:appcompat:1.6.1] /Users/junho/.gradle/caches/8.13/transforms/d9a4d62ed3515daa505f0eef1dbe1d20/transformed/appcompat-1.6.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.emoji2:emoji2-views-helper:1.2.0] /Users/junho/.gradle/caches/8.13/transforms/cd9755ead3b54a1ea3041c9253b93d2f/transformed/emoji2-views-helper-1.2.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.emoji2:emoji2-views-helper:1.2.0] /Users/junho/.gradle/caches/8.13/transforms/cd9755ead3b54a1ea3041c9253b93d2f/transformed/emoji2-views-helper-1.2.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.emoji2:emoji2:1.2.0] /Users/junho/.gradle/caches/8.13/transforms/c376007a476340b795b53efd242479e4/transformed/emoji2-1.2.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.emoji2:emoji2:1.2.0] /Users/junho/.gradle/caches/8.13/transforms/c376007a476340b795b53efd242479e4/transformed/emoji2-1.2.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.viewpager2:viewpager2:1.0.0] /Users/junho/.gradle/caches/8.13/transforms/d7e3020cebfb32e70571e00db8695d18/transformed/viewpager2-1.0.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.viewpager2:viewpager2:1.0.0] /Users/junho/.gradle/caches/8.13/transforms/d7e3020cebfb32e70571e00db8695d18/transformed/viewpager2-1.0.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.fragment:fragment:1.3.6] /Users/junho/.gradle/caches/8.13/transforms/c2ef17c8078ac01507fed8af24daf224/transformed/fragment-1.3.6/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.fragment:fragment:1.3.6] /Users/junho/.gradle/caches/8.13/transforms/c2ef17c8078ac01507fed8af24daf224/transformed/fragment-1.3.6/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.activity:activity:1.8.0] /Users/junho/.gradle/caches/8.13/transforms/2ba3b891f85dcf81f887383af0f9ca1c/transformed/activity-1.8.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.activity:activity:1.8.0] /Users/junho/.gradle/caches/8.13/transforms/2ba3b891f85dcf81f887383af0f9ca1c/transformed/activity-1.8.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.drawerlayout:drawerlayout:1.1.1] /Users/junho/.gradle/caches/8.13/transforms/665fedd2547f84de950ab1cad3440ca3/transformed/drawerlayout-1.1.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.drawerlayout:drawerlayout:1.1.1] /Users/junho/.gradle/caches/8.13/transforms/665fedd2547f84de950ab1cad3440ca3/transformed/drawerlayout-1.1.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.coordinatorlayout:coordinatorlayout:1.1.0] /Users/junho/.gradle/caches/8.13/transforms/fb5c30b805d081f326f94214ad5d10dd/transformed/coordinatorlayout-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.coordinatorlayout:coordinatorlayout:1.1.0] /Users/junho/.gradle/caches/8.13/transforms/fb5c30b805d081f326f94214ad5d10dd/transformed/coordinatorlayout-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.dynamicanimation:dynamicanimation:1.0.0] /Users/junho/.gradle/caches/8.13/transforms/f7b25d1cf68c76d08a502a28f064c364/transformed/dynamicanimation-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.dynamicanimation:dynamicanimation:1.0.0] /Users/junho/.gradle/caches/8.13/transforms/f7b25d1cf68c76d08a502a28f064c364/transformed/dynamicanimation-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.transition:transition:1.2.0] /Users/junho/.gradle/caches/8.13/transforms/2f9e04008ffce060ed824caa3d2418e2/transformed/transition-1.2.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.transition:transition:1.2.0] /Users/junho/.gradle/caches/8.13/transforms/2f9e04008ffce060ed824caa3d2418e2/transformed/transition-1.2.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] /Users/junho/.gradle/caches/8.13/transforms/bf3256e0dd75cf24d0df172690df4c6c/transformed/vectordrawable-animated-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] /Users/junho/.gradle/caches/8.13/transforms/bf3256e0dd75cf24d0df172690df4c6c/transformed/vectordrawable-animated-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] /Users/junho/.gradle/caches/8.13/transforms/943eddd62a02a4ba5defc93a587b40dd/transformed/vectordrawable-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] /Users/junho/.gradle/caches/8.13/transforms/943eddd62a02a4ba5defc93a587b40dd/transformed/vectordrawable-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.viewpager:viewpager:1.0.0] /Users/junho/.gradle/caches/8.13/transforms/fad136c4979e7612bbeb191aa8ed045d/transformed/viewpager-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.viewpager:viewpager:1.0.0] /Users/junho/.gradle/caches/8.13/transforms/fad136c4979e7612bbeb191aa8ed045d/transformed/viewpager-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.legacy:legacy-support-core-utils:1.0.0] /Users/junho/.gradle/caches/8.13/transforms/a448e8639db87dfda6843417ca0514cd/transformed/legacy-support-core-utils-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.legacy:legacy-support-core-utils:1.0.0] /Users/junho/.gradle/caches/8.13/transforms/a448e8639db87dfda6843417ca0514cd/transformed/legacy-support-core-utils-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.loader:loader:1.0.0] /Users/junho/.gradle/caches/8.13/transforms/79a1abe27877413d9f4f05b45e339791/transformed/loader-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.loader:loader:1.0.0] /Users/junho/.gradle/caches/8.13/transforms/79a1abe27877413d9f4f05b45e339791/transformed/loader-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.recyclerview:recyclerview:1.1.0] /Users/junho/.gradle/caches/8.13/transforms/38856f742cddea6b736a8727200c1fca/transformed/recyclerview-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.recyclerview:recyclerview:1.1.0] /Users/junho/.gradle/caches/8.13/transforms/38856f742cddea6b736a8727200c1fca/transformed/recyclerview-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.customview:customview:1.1.0] /Users/junho/.gradle/caches/8.13/transforms/ed5c3d19809f46cfcf2b0ff7504a8a46/transformed/customview-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.customview:customview:1.1.0] /Users/junho/.gradle/caches/8.13/transforms/ed5c3d19809f46cfcf2b0ff7504a8a46/transformed/customview-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.core:core:1.12.0] /Users/junho/.gradle/caches/8.13/transforms/cc59198c36d1feb44c908fd4b8dcb2e5/transformed/core-1.12.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.core:core:1.12.0] /Users/junho/.gradle/caches/8.13/transforms/cc59198c36d1feb44c908fd4b8dcb2e5/transformed/core-1.12.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate:1.2.1] /Users/junho/.gradle/caches/8.13/transforms/4821b9eca2aaf58e1410ef49f665e19a/transformed/savedstate-1.2.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate:1.2.1] /Users/junho/.gradle/caches/8.13/transforms/4821b9eca2aaf58e1410ef49f665e19a/transformed/savedstate-1.2.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.1] /Users/junho/.gradle/caches/8.13/transforms/8172e110058629ed396ad7d593c385d4/transformed/lifecycle-process-2.6.1/AndroidManifest.xml:21:5-44
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.1] /Users/junho/.gradle/caches/8.13/transforms/8172e110058629ed396ad7d593c385d4/transformed/lifecycle-process-2.6.1/AndroidManifest.xml:21:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.6.1] /Users/junho/.gradle/caches/8.13/transforms/83bd1d852039195fd2e9c0a1e04cd135/transformed/lifecycle-livedata-core-2.6.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.6.1] /Users/junho/.gradle/caches/8.13/transforms/83bd1d852039195fd2e9c0a1e04cd135/transformed/lifecycle-livedata-core-2.6.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.6.1] /Users/junho/.gradle/caches/8.13/transforms/ec35183c14b41dfed2964015d542480e/transformed/lifecycle-livedata-2.6.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.6.1] /Users/junho/.gradle/caches/8.13/transforms/ec35183c14b41dfed2964015d542480e/transformed/lifecycle-livedata-2.6.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.6.1] /Users/junho/.gradle/caches/8.13/transforms/e4f9a4f23573e86420990ec7ba02fdf5/transformed/lifecycle-viewmodel-2.6.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.6.1] /Users/junho/.gradle/caches/8.13/transforms/e4f9a4f23573e86420990ec7ba02fdf5/transformed/lifecycle-viewmodel-2.6.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime:2.6.1] /Users/junho/.gradle/caches/8.13/transforms/5a7cce8122a8cb9b046d7c45aa13f0f3/transformed/lifecycle-runtime-2.6.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime:2.6.1] /Users/junho/.gradle/caches/8.13/transforms/5a7cce8122a8cb9b046d7c45aa13f0f3/transformed/lifecycle-runtime-2.6.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.6.1] /Users/junho/.gradle/caches/8.13/transforms/b83bb018fac19b2b9687da1fdaaf7ac2/transformed/lifecycle-viewmodel-savedstate-2.6.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.6.1] /Users/junho/.gradle/caches/8.13/transforms/b83bb018fac19b2b9687da1fdaaf7ac2/transformed/lifecycle-viewmodel-savedstate-2.6.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.core:core-ktx:1.12.0] /Users/junho/.gradle/caches/8.13/transforms/044f5291a1ddad19e3795e85f84cc08c/transformed/core-ktx-1.12.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.core:core-ktx:1.12.0] /Users/junho/.gradle/caches/8.13/transforms/044f5291a1ddad19e3795e85f84cc08c/transformed/core-ktx-1.12.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.annotation:annotation-experimental:1.3.0] /Users/junho/.gradle/caches/8.13/transforms/fbf81a9a6b63650751ad75fbf8064854/transformed/annotation-experimental-1.3.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.annotation:annotation-experimental:1.3.0] /Users/junho/.gradle/caches/8.13/transforms/fbf81a9a6b63650751ad75fbf8064854/transformed/annotation-experimental-1.3.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] /Users/junho/.gradle/caches/8.13/transforms/046355469467c2ec54233380093d7f66/transformed/cursoradapter-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] /Users/junho/.gradle/caches/8.13/transforms/046355469467c2ec54233380093d7f66/transformed/cursoradapter-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.cardview:cardview:1.0.0] /Users/junho/.gradle/caches/8.13/transforms/d0242ab6746384239f97c874f3843fe4/transformed/cardview-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.cardview:cardview:1.0.0] /Users/junho/.gradle/caches/8.13/transforms/d0242ab6746384239f97c874f3843fe4/transformed/cardview-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.interpolator:interpolator:1.0.0] /Users/junho/.gradle/caches/8.13/transforms/5f270912eb031d0f2238cbd686aeac9f/transformed/interpolator-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.interpolator:interpolator:1.0.0] /Users/junho/.gradle/caches/8.13/transforms/5f270912eb031d0f2238cbd686aeac9f/transformed/interpolator-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /Users/junho/.gradle/caches/8.13/transforms/81e73dc2f9040309f22dd16ae6175347/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /Users/junho/.gradle/caches/8.13/transforms/81e73dc2f9040309f22dd16ae6175347/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.0] /Users/junho/.gradle/caches/8.13/transforms/200f5f57ce402ecca8f8c8ac807ff41d/transformed/profileinstaller-1.3.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.0] /Users/junho/.gradle/caches/8.13/transforms/200f5f57ce402ecca8f8c8ac807ff41d/transformed/profileinstaller-1.3.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/junho/.gradle/caches/8.13/transforms/9f8e004dd1e851eac277c69904937733/transformed/startup-runtime-1.1.1/AndroidManifest.xml:21:5-23:41
+MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/junho/.gradle/caches/8.13/transforms/9f8e004dd1e851eac277c69904937733/transformed/startup-runtime-1.1.1/AndroidManifest.xml:21:5-23:41
+MERGED from [androidx.tracing:tracing:1.0.0] /Users/junho/.gradle/caches/8.13/transforms/1107ebc330ab85fe64a8fe3bc78bb285/transformed/tracing-1.0.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.tracing:tracing:1.0.0] /Users/junho/.gradle/caches/8.13/transforms/1107ebc330ab85fe64a8fe3bc78bb285/transformed/tracing-1.0.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.arch.core:core-runtime:2.2.0] /Users/junho/.gradle/caches/8.13/transforms/ff0efdb85bdd9745b26ba35f107dabbd/transformed/core-runtime-2.2.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.arch.core:core-runtime:2.2.0] /Users/junho/.gradle/caches/8.13/transforms/ff0efdb85bdd9745b26ba35f107dabbd/transformed/core-runtime-2.2.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.documentfile:documentfile:1.0.0] /Users/junho/.gradle/caches/8.13/transforms/98df8eaececc5c656414e395e8de5bab/transformed/documentfile-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.documentfile:documentfile:1.0.0] /Users/junho/.gradle/caches/8.13/transforms/98df8eaececc5c656414e395e8de5bab/transformed/documentfile-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.localbroadcastmanager:localbroadcastmanager:1.0.0] /Users/junho/.gradle/caches/8.13/transforms/0e54def42befd16565d1036502d9cb55/transformed/localbroadcastmanager-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.localbroadcastmanager:localbroadcastmanager:1.0.0] /Users/junho/.gradle/caches/8.13/transforms/0e54def42befd16565d1036502d9cb55/transformed/localbroadcastmanager-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.print:print:1.0.0] /Users/junho/.gradle/caches/8.13/transforms/f54127fc03024c400c5d74ecc409c797/transformed/print-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.print:print:1.0.0] /Users/junho/.gradle/caches/8.13/transforms/f54127fc03024c400c5d74ecc409c797/transformed/print-1.0.0/AndroidManifest.xml:20:5-44
+	android:targetSdkVersion
+		INJECTED from /Users/junho/Documents/Project/quick-poll-pipeline/QuickPollNativeAndroid/app/src/main/AndroidManifest.xml
+	android:minSdkVersion
+		INJECTED from /Users/junho/Documents/Project/quick-poll-pipeline/QuickPollNativeAndroid/app/src/main/AndroidManifest.xml
+provider#androidx.startup.InitializationProvider
+ADDED from [androidx.emoji2:emoji2:1.2.0] /Users/junho/.gradle/caches/8.13/transforms/c376007a476340b795b53efd242479e4/transformed/emoji2-1.2.0/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.1] /Users/junho/.gradle/caches/8.13/transforms/8172e110058629ed396ad7d593c385d4/transformed/lifecycle-process-2.6.1/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.1] /Users/junho/.gradle/caches/8.13/transforms/8172e110058629ed396ad7d593c385d4/transformed/lifecycle-process-2.6.1/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.0] /Users/junho/.gradle/caches/8.13/transforms/200f5f57ce402ecca8f8c8ac807ff41d/transformed/profileinstaller-1.3.0/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.0] /Users/junho/.gradle/caches/8.13/transforms/200f5f57ce402ecca8f8c8ac807ff41d/transformed/profileinstaller-1.3.0/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/junho/.gradle/caches/8.13/transforms/9f8e004dd1e851eac277c69904937733/transformed/startup-runtime-1.1.1/AndroidManifest.xml:26:9-30:34
+MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/junho/.gradle/caches/8.13/transforms/9f8e004dd1e851eac277c69904937733/transformed/startup-runtime-1.1.1/AndroidManifest.xml:26:9-30:34
+	tools:node
+		ADDED from [androidx.emoji2:emoji2:1.2.0] /Users/junho/.gradle/caches/8.13/transforms/c376007a476340b795b53efd242479e4/transformed/emoji2-1.2.0/AndroidManifest.xml:28:13-31
+	android:authorities
+		ADDED from [androidx.emoji2:emoji2:1.2.0] /Users/junho/.gradle/caches/8.13/transforms/c376007a476340b795b53efd242479e4/transformed/emoji2-1.2.0/AndroidManifest.xml:26:13-68
+	android:exported
+		ADDED from [androidx.emoji2:emoji2:1.2.0] /Users/junho/.gradle/caches/8.13/transforms/c376007a476340b795b53efd242479e4/transformed/emoji2-1.2.0/AndroidManifest.xml:27:13-37
+	android:name
+		ADDED from [androidx.emoji2:emoji2:1.2.0] /Users/junho/.gradle/caches/8.13/transforms/c376007a476340b795b53efd242479e4/transformed/emoji2-1.2.0/AndroidManifest.xml:25:13-67
+meta-data#androidx.emoji2.text.EmojiCompatInitializer
+ADDED from [androidx.emoji2:emoji2:1.2.0] /Users/junho/.gradle/caches/8.13/transforms/c376007a476340b795b53efd242479e4/transformed/emoji2-1.2.0/AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.emoji2:emoji2:1.2.0] /Users/junho/.gradle/caches/8.13/transforms/c376007a476340b795b53efd242479e4/transformed/emoji2-1.2.0/AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.emoji2:emoji2:1.2.0] /Users/junho/.gradle/caches/8.13/transforms/c376007a476340b795b53efd242479e4/transformed/emoji2-1.2.0/AndroidManifest.xml:30:17-75
+permission#${applicationId}.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.12.0] /Users/junho/.gradle/caches/8.13/transforms/cc59198c36d1feb44c908fd4b8dcb2e5/transformed/core-1.12.0/AndroidManifest.xml:22:5-24:47
+	android:protectionLevel
+		ADDED from [androidx.core:core:1.12.0] /Users/junho/.gradle/caches/8.13/transforms/cc59198c36d1feb44c908fd4b8dcb2e5/transformed/core-1.12.0/AndroidManifest.xml:24:9-44
+	android:name
+		ADDED from [androidx.core:core:1.12.0] /Users/junho/.gradle/caches/8.13/transforms/cc59198c36d1feb44c908fd4b8dcb2e5/transformed/core-1.12.0/AndroidManifest.xml:23:9-81
+permission#com.local.quickpollnative.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.12.0] /Users/junho/.gradle/caches/8.13/transforms/cc59198c36d1feb44c908fd4b8dcb2e5/transformed/core-1.12.0/AndroidManifest.xml:22:5-24:47
+	android:protectionLevel
+		ADDED from [androidx.core:core:1.12.0] /Users/junho/.gradle/caches/8.13/transforms/cc59198c36d1feb44c908fd4b8dcb2e5/transformed/core-1.12.0/AndroidManifest.xml:24:9-44
+	android:name
+		ADDED from [androidx.core:core:1.12.0] /Users/junho/.gradle/caches/8.13/transforms/cc59198c36d1feb44c908fd4b8dcb2e5/transformed/core-1.12.0/AndroidManifest.xml:23:9-81
+uses-permission#${applicationId}.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.12.0] /Users/junho/.gradle/caches/8.13/transforms/cc59198c36d1feb44c908fd4b8dcb2e5/transformed/core-1.12.0/AndroidManifest.xml:26:5-97
+	android:name
+		ADDED from [androidx.core:core:1.12.0] /Users/junho/.gradle/caches/8.13/transforms/cc59198c36d1feb44c908fd4b8dcb2e5/transformed/core-1.12.0/AndroidManifest.xml:26:22-94
+uses-permission#com.local.quickpollnative.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.12.0] /Users/junho/.gradle/caches/8.13/transforms/cc59198c36d1feb44c908fd4b8dcb2e5/transformed/core-1.12.0/AndroidManifest.xml:26:5-97
+	android:name
+		ADDED from [androidx.core:core:1.12.0] /Users/junho/.gradle/caches/8.13/transforms/cc59198c36d1feb44c908fd4b8dcb2e5/transformed/core-1.12.0/AndroidManifest.xml:26:22-94
+meta-data#androidx.lifecycle.ProcessLifecycleInitializer
+ADDED from [androidx.lifecycle:lifecycle-process:2.6.1] /Users/junho/.gradle/caches/8.13/transforms/8172e110058629ed396ad7d593c385d4/transformed/lifecycle-process-2.6.1/AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.lifecycle:lifecycle-process:2.6.1] /Users/junho/.gradle/caches/8.13/transforms/8172e110058629ed396ad7d593c385d4/transformed/lifecycle-process-2.6.1/AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.lifecycle:lifecycle-process:2.6.1] /Users/junho/.gradle/caches/8.13/transforms/8172e110058629ed396ad7d593c385d4/transformed/lifecycle-process-2.6.1/AndroidManifest.xml:30:17-78
+meta-data#androidx.profileinstaller.ProfileInstallerInitializer
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] /Users/junho/.gradle/caches/8.13/transforms/200f5f57ce402ecca8f8c8ac807ff41d/transformed/profileinstaller-1.3.0/AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] /Users/junho/.gradle/caches/8.13/transforms/200f5f57ce402ecca8f8c8ac807ff41d/transformed/profileinstaller-1.3.0/AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] /Users/junho/.gradle/caches/8.13/transforms/200f5f57ce402ecca8f8c8ac807ff41d/transformed/profileinstaller-1.3.0/AndroidManifest.xml:30:17-85
+receiver#androidx.profileinstaller.ProfileInstallReceiver
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] /Users/junho/.gradle/caches/8.13/transforms/200f5f57ce402ecca8f8c8ac807ff41d/transformed/profileinstaller-1.3.0/AndroidManifest.xml:34:9-52:20
+	android:enabled
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] /Users/junho/.gradle/caches/8.13/transforms/200f5f57ce402ecca8f8c8ac807ff41d/transformed/profileinstaller-1.3.0/AndroidManifest.xml:37:13-35
+	android:exported
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] /Users/junho/.gradle/caches/8.13/transforms/200f5f57ce402ecca8f8c8ac807ff41d/transformed/profileinstaller-1.3.0/AndroidManifest.xml:38:13-36
+	android:permission
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] /Users/junho/.gradle/caches/8.13/transforms/200f5f57ce402ecca8f8c8ac807ff41d/transformed/profileinstaller-1.3.0/AndroidManifest.xml:39:13-57
+	android:directBootAware
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] /Users/junho/.gradle/caches/8.13/transforms/200f5f57ce402ecca8f8c8ac807ff41d/transformed/profileinstaller-1.3.0/AndroidManifest.xml:36:13-44
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] /Users/junho/.gradle/caches/8.13/transforms/200f5f57ce402ecca8f8c8ac807ff41d/transformed/profileinstaller-1.3.0/AndroidManifest.xml:35:13-76
+intent-filter#action:name:androidx.profileinstaller.action.INSTALL_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] /Users/junho/.gradle/caches/8.13/transforms/200f5f57ce402ecca8f8c8ac807ff41d/transformed/profileinstaller-1.3.0/AndroidManifest.xml:40:13-42:29
+action#androidx.profileinstaller.action.INSTALL_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] /Users/junho/.gradle/caches/8.13/transforms/200f5f57ce402ecca8f8c8ac807ff41d/transformed/profileinstaller-1.3.0/AndroidManifest.xml:41:17-91
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] /Users/junho/.gradle/caches/8.13/transforms/200f5f57ce402ecca8f8c8ac807ff41d/transformed/profileinstaller-1.3.0/AndroidManifest.xml:41:25-88
+intent-filter#action:name:androidx.profileinstaller.action.SKIP_FILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] /Users/junho/.gradle/caches/8.13/transforms/200f5f57ce402ecca8f8c8ac807ff41d/transformed/profileinstaller-1.3.0/AndroidManifest.xml:43:13-45:29
+action#androidx.profileinstaller.action.SKIP_FILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] /Users/junho/.gradle/caches/8.13/transforms/200f5f57ce402ecca8f8c8ac807ff41d/transformed/profileinstaller-1.3.0/AndroidManifest.xml:44:17-85
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] /Users/junho/.gradle/caches/8.13/transforms/200f5f57ce402ecca8f8c8ac807ff41d/transformed/profileinstaller-1.3.0/AndroidManifest.xml:44:25-82
+intent-filter#action:name:androidx.profileinstaller.action.SAVE_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] /Users/junho/.gradle/caches/8.13/transforms/200f5f57ce402ecca8f8c8ac807ff41d/transformed/profileinstaller-1.3.0/AndroidManifest.xml:46:13-48:29
+action#androidx.profileinstaller.action.SAVE_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] /Users/junho/.gradle/caches/8.13/transforms/200f5f57ce402ecca8f8c8ac807ff41d/transformed/profileinstaller-1.3.0/AndroidManifest.xml:47:17-88
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] /Users/junho/.gradle/caches/8.13/transforms/200f5f57ce402ecca8f8c8ac807ff41d/transformed/profileinstaller-1.3.0/AndroidManifest.xml:47:25-85
+intent-filter#action:name:androidx.profileinstaller.action.BENCHMARK_OPERATION
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] /Users/junho/.gradle/caches/8.13/transforms/200f5f57ce402ecca8f8c8ac807ff41d/transformed/profileinstaller-1.3.0/AndroidManifest.xml:49:13-51:29
+action#androidx.profileinstaller.action.BENCHMARK_OPERATION
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] /Users/junho/.gradle/caches/8.13/transforms/200f5f57ce402ecca8f8c8ac807ff41d/transformed/profileinstaller-1.3.0/AndroidManifest.xml:50:17-95
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] /Users/junho/.gradle/caches/8.13/transforms/200f5f57ce402ecca8f8c8ac807ff41d/transformed/profileinstaller-1.3.0/AndroidManifest.xml:50:25-92

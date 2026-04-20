@@ -1,0 +1,158 @@
+[
+    {
+        "merged": "/Users/junho/.gradle/daemon/8.13/com.local.quickpollnative.app-debug-31:/drawable_bg_nav_chip_active.xml.flat",
+        "source": "/Users/junho/.gradle/daemon/8.13/com.local.quickpollnative.app-main-33:/drawable/bg_nav_chip_active.xml"
+    },
+    {
+        "merged": "/Users/junho/.gradle/daemon/8.13/com.local.quickpollnative.app-debug-31:/drawable_bg_field.xml.flat",
+        "source": "/Users/junho/.gradle/daemon/8.13/com.local.quickpollnative.app-main-33:/drawable/bg_field.xml"
+    },
+    {
+        "merged": "/Users/junho/.gradle/daemon/8.13/com.local.quickpollnative.app-debug-31:/layout_item_vote_option.xml.flat",
+        "source": "/Users/junho/.gradle/daemon/8.13/com.local.quickpollnative.app-main-33:/layout/item_vote_option.xml"
+    },
+    {
+        "merged": "/Users/junho/.gradle/daemon/8.13/com.local.quickpollnative.app-debug-31:/drawable_bg_image_placeholder.xml.flat",
+        "source": "/Users/junho/.gradle/daemon/8.13/com.local.quickpollnative.app-main-33:/drawable/bg_image_placeholder.xml"
+    },
+    {
+        "merged": "/Users/junho/.gradle/daemon/8.13/com.local.quickpollnative.app-debug-31:/layout_activity_main.xml.flat",
+        "source": "/Users/junho/.gradle/daemon/8.13/com.local.quickpollnative.app-main-33:/layout/activity_main.xml"
+    },
+    {
+        "merged": "/Users/junho/.gradle/daemon/8.13/com.local.quickpollnative.app-debug-31:/drawable_bg_result_card_selected.xml.flat",
+        "source": "/Users/junho/.gradle/daemon/8.13/com.local.quickpollnative.app-main-33:/drawable/bg_result_card_selected.xml"
+    },
+    {
+        "merged": "/Users/junho/.gradle/daemon/8.13/com.local.quickpollnative.app-debug-31:/drawable_bg_theme_button_selected_dark.xml.flat",
+        "source": "/Users/junho/.gradle/daemon/8.13/com.local.quickpollnative.app-main-33:/drawable/bg_theme_button_selected_dark.xml"
+    },
+    {
+        "merged": "/Users/junho/.gradle/daemon/8.13/com.local.quickpollnative.app-debug-31:/drawable_bg_status_pill.xml.flat",
+        "source": "/Users/junho/.gradle/daemon/8.13/com.local.quickpollnative.app-main-33:/drawable/bg_status_pill.xml"
+    },
+    {
+        "merged": "/Users/junho/.gradle/daemon/8.13/com.local.quickpollnative.app-debug-31:/drawable_bg_result_card_selected_dark.xml.flat",
+        "source": "/Users/junho/.gradle/daemon/8.13/com.local.quickpollnative.app-main-33:/drawable/bg_result_card_selected_dark.xml"
+    },
+    {
+        "merged": "/Users/junho/.gradle/daemon/8.13/com.local.quickpollnative.app-debug-31:/drawable_bg_vote_label_scrim.xml.flat",
+        "source": "/Users/junho/.gradle/daemon/8.13/com.local.quickpollnative.app-main-33:/drawable/bg_vote_label_scrim.xml"
+    },
+    {
+        "merged": "/Users/junho/.gradle/daemon/8.13/com.local.quickpollnative.app-debug-31:/drawable_bg_vote_option.xml.flat",
+        "source": "/Users/junho/.gradle/daemon/8.13/com.local.quickpollnative.app-main-33:/drawable/bg_vote_option.xml"
+    },
+    {
+        "merged": "/Users/junho/.gradle/daemon/8.13/com.local.quickpollnative.app-debug-31:/drawable_bg_result_fill_dark.xml.flat",
+        "source": "/Users/junho/.gradle/daemon/8.13/com.local.quickpollnative.app-main-33:/drawable/bg_result_fill_dark.xml"
+    },
+    {
+        "merged": "com.local.quickpollnative.app-debug-31:/layout_activity_main.xml.flat",
+        "source": "com.local.quickpollnative.app-main-33:/layout/activity_main.xml"
+    },
+    {
+        "merged": "/Users/junho/.gradle/daemon/8.13/com.local.quickpollnative.app-debug-31:/drawable_bg_selected_badge.xml.flat",
+        "source": "/Users/junho/.gradle/daemon/8.13/com.local.quickpollnative.app-main-33:/drawable/bg_selected_badge.xml"
+    },
+    {
+        "merged": "/Users/junho/.gradle/daemon/8.13/com.local.quickpollnative.app-debug-31:/layout_item_option_editor.xml.flat",
+        "source": "/Users/junho/.gradle/daemon/8.13/com.local.quickpollnative.app-main-33:/layout/item_option_editor.xml"
+    },
+    {
+        "merged": "/Users/junho/.gradle/daemon/8.13/com.local.quickpollnative.app-debug-31:/drawable_bg_theme_button_light.xml.flat",
+        "source": "/Users/junho/.gradle/daemon/8.13/com.local.quickpollnative.app-main-33:/drawable/bg_theme_button_light.xml"
+    },
+    {
+        "merged": "/Users/junho/.gradle/daemon/8.13/com.local.quickpollnative.app-debug-31:/drawable_bg_vote_option_light.xml.flat",
+        "source": "/Users/junho/.gradle/daemon/8.13/com.local.quickpollnative.app-main-33:/drawable/bg_vote_option_light.xml"
+    },
+    {
+        "merged": "/Users/junho/.gradle/daemon/8.13/com.local.quickpollnative.app-debug-31:/drawable_bg_result_fill_light.xml.flat",
+        "source": "/Users/junho/.gradle/daemon/8.13/com.local.quickpollnative.app-main-33:/drawable/bg_result_fill_light.xml"
+    },
+    {
+        "merged": "/Users/junho/.gradle/daemon/8.13/com.local.quickpollnative.app-debug-31:/drawable_bg_result_track_light.xml.flat",
+        "source": "/Users/junho/.gradle/daemon/8.13/com.local.quickpollnative.app-main-33:/drawable/bg_result_track_light.xml"
+    },
+    {
+        "merged": "/Users/junho/.gradle/daemon/8.13/com.local.quickpollnative.app-debug-31:/drawable_bg_result_fill.xml.flat",
+        "source": "/Users/junho/.gradle/daemon/8.13/com.local.quickpollnative.app-main-33:/drawable/bg_result_fill.xml"
+    },
+    {
+        "merged": "/Users/junho/.gradle/daemon/8.13/com.local.quickpollnative.app-debug-31:/drawable_bg_nav_chip_inactive.xml.flat",
+        "source": "/Users/junho/.gradle/daemon/8.13/com.local.quickpollnative.app-main-33:/drawable/bg_nav_chip_inactive.xml"
+    },
+    {
+        "merged": "/Users/junho/.gradle/daemon/8.13/com.local.quickpollnative.app-debug-31:/drawable_bg_result_track.xml.flat",
+        "source": "/Users/junho/.gradle/daemon/8.13/com.local.quickpollnative.app-main-33:/drawable/bg_result_track.xml"
+    },
+    {
+        "merged": "/Users/junho/.gradle/daemon/8.13/com.local.quickpollnative.app-debug-31:/drawable_bg_selected_badge_light.xml.flat",
+        "source": "/Users/junho/.gradle/daemon/8.13/com.local.quickpollnative.app-main-33:/drawable/bg_selected_badge_light.xml"
+    },
+    {
+        "merged": "com.local.quickpollnative.app-debug-31:/layout_item_option_editor.xml.flat",
+        "source": "com.local.quickpollnative.app-main-33:/layout/item_option_editor.xml"
+    },
+    {
+        "merged": "/Users/junho/.gradle/daemon/8.13/com.local.quickpollnative.app-debug-31:/drawable_bg_result_card.xml.flat",
+        "source": "/Users/junho/.gradle/daemon/8.13/com.local.quickpollnative.app-main-33:/drawable/bg_result_card.xml"
+    },
+    {
+        "merged": "/Users/junho/.gradle/daemon/8.13/com.local.quickpollnative.app-debug-31:/drawable_bg_selected_badge_dark.xml.flat",
+        "source": "/Users/junho/.gradle/daemon/8.13/com.local.quickpollnative.app-main-33:/drawable/bg_selected_badge_dark.xml"
+    },
+    {
+        "merged": "/Users/junho/.gradle/daemon/8.13/com.local.quickpollnative.app-debug-31:/drawable_bg_primary_button.xml.flat",
+        "source": "/Users/junho/.gradle/daemon/8.13/com.local.quickpollnative.app-main-33:/drawable/bg_primary_button.xml"
+    },
+    {
+        "merged": "/Users/junho/.gradle/daemon/8.13/com.local.quickpollnative.app-debug-31:/drawable_bg_result_track_dark.xml.flat",
+        "source": "/Users/junho/.gradle/daemon/8.13/com.local.quickpollnative.app-main-33:/drawable/bg_result_track_dark.xml"
+    },
+    {
+        "merged": "/Users/junho/.gradle/daemon/8.13/com.local.quickpollnative.app-debug-31:/drawable_bg_image_frame.xml.flat",
+        "source": "/Users/junho/.gradle/daemon/8.13/com.local.quickpollnative.app-main-33:/drawable/bg_image_frame.xml"
+    },
+    {
+        "merged": "/Users/junho/.gradle/daemon/8.13/com.local.quickpollnative.app-debug-31:/drawable_bg_theme_button_selected_light.xml.flat",
+        "source": "/Users/junho/.gradle/daemon/8.13/com.local.quickpollnative.app-main-33:/drawable/bg_theme_button_selected_light.xml"
+    },
+    {
+        "merged": "/Users/junho/.gradle/daemon/8.13/com.local.quickpollnative.app-debug-31:/drawable_bg_vote_option_dark.xml.flat",
+        "source": "/Users/junho/.gradle/daemon/8.13/com.local.quickpollnative.app-main-33:/drawable/bg_vote_option_dark.xml"
+    },
+    {
+        "merged": "/Users/junho/.gradle/daemon/8.13/com.local.quickpollnative.app-debug-31:/layout_item_result_card.xml.flat",
+        "source": "/Users/junho/.gradle/daemon/8.13/com.local.quickpollnative.app-main-33:/layout/item_result_card.xml"
+    },
+    {
+        "merged": "/Users/junho/.gradle/daemon/8.13/com.local.quickpollnative.app-debug-31:/drawable_bg_secondary_button.xml.flat",
+        "source": "/Users/junho/.gradle/daemon/8.13/com.local.quickpollnative.app-main-33:/drawable/bg_secondary_button.xml"
+    },
+    {
+        "merged": "/Users/junho/.gradle/daemon/8.13/com.local.quickpollnative.app-debug-31:/drawable_bg_result_card_light.xml.flat",
+        "source": "/Users/junho/.gradle/daemon/8.13/com.local.quickpollnative.app-main-33:/drawable/bg_result_card_light.xml"
+    },
+    {
+        "merged": "/Users/junho/.gradle/daemon/8.13/com.local.quickpollnative.app-debug-31:/drawable_bg_vote_label_scrim_dark.xml.flat",
+        "source": "/Users/junho/.gradle/daemon/8.13/com.local.quickpollnative.app-main-33:/drawable/bg_vote_label_scrim_dark.xml"
+    },
+    {
+        "merged": "/Users/junho/.gradle/daemon/8.13/com.local.quickpollnative.app-debug-31:/drawable_bg_result_card_dark.xml.flat",
+        "source": "/Users/junho/.gradle/daemon/8.13/com.local.quickpollnative.app-main-33:/drawable/bg_result_card_dark.xml"
+    },
+    {
+        "merged": "/Users/junho/.gradle/daemon/8.13/com.local.quickpollnative.app-debug-31:/drawable_bg_result_card_selected_light.xml.flat",
+        "source": "/Users/junho/.gradle/daemon/8.13/com.local.quickpollnative.app-main-33:/drawable/bg_result_card_selected_light.xml"
+    },
+    {
+        "merged": "/Users/junho/.gradle/daemon/8.13/com.local.quickpollnative.app-debug-31:/drawable_bg_vote_label_scrim_light.xml.flat",
+        "source": "/Users/junho/.gradle/daemon/8.13/com.local.quickpollnative.app-main-33:/drawable/bg_vote_label_scrim_light.xml"
+    },
+    {
+        "merged": "/Users/junho/.gradle/daemon/8.13/com.local.quickpollnative.app-debug-31:/drawable_bg_theme_button_dark.xml.flat",
+        "source": "/Users/junho/.gradle/daemon/8.13/com.local.quickpollnative.app-main-33:/drawable/bg_theme_button_dark.xml"
+    }
+]

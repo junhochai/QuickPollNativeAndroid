@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:ns1="http://schemas.android.com/tools">
+    <color name="black">#000000</color>
+    <color name="white">#FFFFFF</color>
+    <dimen name="participant_horizontal_padding">24dp</dimen>
+    <dimen name="vote_button_height">144dp</dimen>
+    <dimen name="vote_button_min_height">180dp</dimen>
+    <dimen name="vote_card_gap">24dp</dimen>
+    <string name="add_option">Add option</string>
+    <string name="admin_heading">Poll Setup</string>
+    <string name="admin_subheading">This version runs entirely on the tablet. Create the poll here, then hand the tablet to participants.</string>
+    <string name="app_name">Quick Poll Native</string>
+    <string name="back_to_poll">Back to poll</string>
+    <string name="cancel">Cancel</string>
+    <string name="choose_image">Choose image</string>
+    <string name="clear_image">Clear image</string>
+    <string name="export_csv">Export CSV</string>
+    <string name="export_failed_message">Could not export the CSV file.</string>
+    <string name="export_saved_message">Saved to Downloads/QuickPoll/%1$s</string>
+    <string name="image_selected">Image selected</string>
+    <string name="max_options_message">You can use up to 12 options.</string>
+    <string name="min_options_message">At least 2 options are required.</string>
+    <string name="no_image_selected">No image selected yet</string>
+    <string name="option_hint">Option label</string>
+    <string name="options_heading">Options</string>
+    <string name="poll_saved_message">Poll saved locally on this tablet.</string>
+    <string name="prompt_hint">Prompt or instruction</string>
+    <string name="remove_option">Remove</string>
+    <string name="results_countdown_format">%1$d</string>
+    <string name="results_heading">투표 완료</string>
+    <string name="save">Save</string>
+    <string name="save_poll">Save poll</string>
+    <string name="save_poll_confirm">Save and reset</string>
+    <string name="save_poll_confirm_message">This will save the new poll setup and reset the current votes.</string>
+    <string name="save_poll_confirm_title">Save new poll settings?</string>
+    <string name="selected_badge">내 선택</string>
+    <string name="share_csv">Share CSV</string>
+    <string name="share_ready_message">Ready to share: %1$s</string>
+    <string name="theme_dark_blue">스카이블루</string>
+    <string name="theme_heading">Display theme</string>
+    <string name="theme_off_white">오프화이트</string>
+    <string name="title_hint">Poll title</string>
+    <string name="total_votes_format">총 투표 수: %1$d</string>
+    <string name="validation_prompt_required">Enter a prompt first.</string>
+    <string name="validation_title_required">Enter a poll title first.</string>
+    <string name="validation_unique_options">Each option needs a unique label.</string>
+    <string name="vote_count_format">%1$d표</string>
+    <string name="vote_percent_format">%1$.1f%%</string>
+    <style name="Theme.QuickPollNativeAndroid" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="android:statusBarColor">@android:color/black</item>
+        <item name="android:navigationBarColor">@android:color/black</item>
+        <item name="android:windowBackground">@android:color/black</item>
+        <item name="android:windowFullscreen">true</item>
+        <item name="android:forceDarkAllowed" ns1:targetApi="q">false</item>
+    </style>
+</resources>

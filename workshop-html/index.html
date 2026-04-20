@@ -1,0 +1,939 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>QuickPollNativeAndroid Build Guide</title>
+  <style>
+    :root {
+      --bg: #ffffff;
+      --paper: #ffffff;
+      --ink: #1f2430;
+      --muted: #5f6878;
+      --line: #e5e7eb;
+      --accent: #2b63d9;
+      --accent-soft: #eef4ff;
+      --code-bg: #111827;
+      --code-ink: #f3f4f6;
+      --radius: 12px;
+      --max: 1080px;
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+      color: var(--ink);
+      background: var(--bg);
+      line-height: 1.55;
+    }
+
+    a { color: var(--accent); text-decoration-thickness: 0.08em; text-underline-offset: 0.16em; }
+    img { max-width: 100%; display: block; }
+    code, pre { font-family: Menlo, Monaco, "Courier New", monospace; }
+
+    .site-bar {
+      position: sticky;
+      top: 0;
+      z-index: 10;
+      background: rgba(255, 255, 255, 0.96);
+      border-bottom: 1px solid var(--line);
+    }
+
+    .site-bar__inner {
+      max-width: var(--max);
+      margin: 0 auto;
+      padding: 12px 24px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+
+    .site-bar__brand {
+      font-size: 0.95rem;
+      font-weight: 600;
+      color: var(--ink);
+    }
+
+    .site-bar__links {
+      display: flex;
+      gap: 16px;
+      font-size: 0.92rem;
+    }
+
+    .wrap {
+      max-width: var(--max);
+      margin: 0 auto;
+      padding: 24px 24px 56px;
+    }
+
+    .hero {
+      padding: 20px 0 20px;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .eyebrow {
+      margin: 0 0 10px;
+      color: var(--accent);
+      font-size: 0.82rem;
+      font-weight: 600;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+    }
+
+    h1, h2, h3 {
+      font-weight: 700;
+      line-height: 1.1;
+      margin: 0;
+    }
+
+    h1 {
+      font-size: clamp(2.2rem, 5vw, 3.5rem);
+      max-width: 14ch;
+      letter-spacing: -0.03em;
+    }
+
+    .hero__lede {
+      max-width: 60ch;
+      font-size: 1rem;
+      color: var(--muted);
+      margin: 14px 0 0;
+    }
+
+    .pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin: 18px 0 0;
+      padding: 0;
+      list-style: none;
+    }
+
+    .pills li {
+      padding: 6px 10px;
+      border-radius: 999px;
+      border: 1px solid var(--line);
+      background: #fafafa;
+      color: var(--muted);
+      font-size: 0.85rem;
+    }
+
+    .layout {
+      display: grid;
+      grid-template-columns: 220px minmax(0, 1fr);
+      gap: 32px;
+      align-items: start;
+      margin-top: 24px;
+    }
+
+    aside {
+      position: sticky;
+      top: 82px;
+      align-self: start;
+    }
+
+    .toc {
+      padding: 14px;
+      background: #fff;
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+    }
+
+    .toc h2 {
+      font-size: 0.88rem;
+      margin-bottom: 10px;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      color: var(--muted);
+    }
+
+    .toc ol {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: grid;
+      gap: 10px;
+    }
+
+    .toc a {
+      display: block;
+      color: var(--ink);
+      text-decoration: none;
+      padding: 6px 8px;
+      border-radius: 8px;
+      font-size: 0.92rem;
+    }
+
+    .toc a.active,
+    .toc a:hover {
+      background: var(--accent-soft);
+      color: #16314f;
+    }
+
+    article {
+      min-width: 0;
+    }
+
+    section {
+      padding: 24px 0;
+      border-bottom: 1px solid var(--line);
+      scroll-margin-top: 88px;
+    }
+
+    section:last-child { border-bottom: 0; }
+
+    .section-kicker {
+      margin: 0 0 8px;
+      color: var(--muted);
+      font-size: 0.78rem;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+    }
+
+    h2 {
+      font-size: clamp(1.6rem, 3vw, 2.4rem);
+      letter-spacing: -0.02em;
+      margin-bottom: 10px;
+    }
+
+    .intro {
+      color: var(--muted);
+      font-size: 1rem;
+      max-width: 62ch;
+      margin-bottom: 14px;
+    }
+
+    .grid-2 {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 14px;
+    }
+
+    .grid-3 {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 14px;
+    }
+
+    .card, .callout, .figure, .step {
+      background: #fff;
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+    }
+
+    .card, .step, .callout {
+      padding: 14px;
+    }
+
+    .card h3, .step h3 {
+      font-size: 1.05rem;
+      margin-bottom: 6px;
+    }
+
+    .card p, .step p, .callout p, .figure figcaption {
+      margin: 0;
+      color: var(--muted);
+    }
+
+    .callout {
+      padding: 14px;
+      margin: 14px 0 0;
+    }
+
+    .callout strong {
+      font-size: 0.82rem;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      color: var(--accent);
+      display: inline-block;
+      margin-bottom: 4px;
+    }
+
+    .figure {
+      padding: 10px;
+      margin: 16px 0 0;
+      overflow: hidden;
+    }
+
+    .figure img {
+      width: 100%;
+      border-radius: 8px;
+      border: 1px solid var(--line);
+    }
+
+    .figure figcaption {
+      padding: 10px 4px 2px;
+      font-size: 0.88rem;
+    }
+
+    pre {
+      margin: 14px 0 0;
+      padding: 14px;
+      border-radius: 10px;
+      background: var(--code-bg);
+      color: var(--code-ink);
+      font-size: 0.86rem;
+      overflow-x: auto;
+    }
+
+    ul, ol {
+      padding-left: 1.25rem;
+      margin: 12px 0 0;
+    }
+
+    li + li { margin-top: 8px; }
+
+    .stack {
+      display: grid;
+      gap: 12px;
+    }
+
+    .mini-steps {
+      display: grid;
+      gap: 10px;
+      margin-top: 14px;
+    }
+
+    .mini-steps .step {
+      display: grid;
+      grid-template-columns: 52px minmax(0, 1fr);
+      gap: 14px;
+      align-items: start;
+    }
+
+    .step-num {
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      background: var(--accent-soft);
+      color: #16314f;
+      display: grid;
+      place-items: center;
+      font-weight: 700;
+      font-size: 0.9rem;
+    }
+
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 12px;
+      margin-top: 14px;
+    }
+
+    .gallery figure {
+      margin: 0;
+      background: #fff;
+      border: 1px solid var(--line);
+      border-radius: 10px;
+      overflow: hidden;
+    }
+
+    .gallery img {
+      aspect-ratio: 16 / 10;
+      object-fit: cover;
+      width: 100%;
+    }
+
+    .gallery figcaption {
+      padding: 8px 10px 10px;
+      font-size: 0.86rem;
+      color: var(--muted);
+    }
+
+    .footer-note {
+      padding: 16px 0 10px;
+      color: var(--muted);
+      font-size: 0.88rem;
+    }
+
+    @media (max-width: 1080px) {
+      .layout {
+        grid-template-columns: 1fr;
+      }
+
+      aside {
+        position: relative;
+        top: 0;
+      }
+    }
+
+    @media (max-width: 820px) {
+      .grid-2,
+      .grid-3,
+      .gallery {
+        grid-template-columns: 1fr;
+      }
+
+      .site-bar__inner {
+        padding-inline: 18px;
+      }
+
+      .wrap {
+        padding-inline: 18px;
+      }
+
+      h1 {
+        max-width: 100%;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header class="site-bar">
+    <div class="site-bar__inner">
+      <div class="site-bar__brand">QuickPollNativeAndroid</div>
+      <nav class="site-bar__links" aria-label="Page links">
+        <a href="#top">Top</a>
+        <a href="#build-demo">First Demo</a>
+        <a href="#next-steps">Stretch Goals</a>
+      </nav>
+    </div>
+  </header>
+
+  <div class="wrap" id="top">
+    <header class="hero">
+      <h1>Build QuickPollNativeAndroid from boilerplate</h1>
+      <p class="hero__lede">
+        Build a local interactive poll tool in Android Studio with one activity, three screen states,
+        and a small set of files you can understand end to end.
+      </p>
+      <ul class="pills" aria-label="Project traits">
+        <li>Android Studio</li>
+        <li>Kotlin + XML</li>
+        <li>Single activity</li>
+        <li>Offline-first</li>
+        <li>Tablet voting</li>
+      </ul>
+    </header>
+
+    <div class="layout">
+      <aside>
+        <nav class="toc" aria-label="Table of contents">
+          <h2>On this page</h2>
+          <ol>
+            <li><a href="#what-you-build">What you build</a></li>
+            <li><a href="#setup">Environment setup</a></li>
+            <li><a href="#roadmap">State machine</a></li>
+            <li><a href="#files">Module 1: Structure</a></li>
+            <li><a href="#config">Module 2: XML composition</a></li>
+            <li><a href="#state">Module 3: State model</a></li>
+            <li><a href="#interaction">Module 4: Render and events</a></li>
+            <li><a href="#countdown">Module 5: Countdown</a></li>
+            <li><a href="#export">Module 6: CSV export</a></li>
+            <li><a href="#build-demo">Runtime sequence</a></li>
+          </ol>
+        </nav>
+      </aside>
+
+      <article>
+        <section id="what-you-build">
+          <p class="section-kicker">01. System overview</p>
+          <h2>Application pipeline</h2>
+          <p class="intro">
+            QuickPollNativeAndroid is a single-activity local polling app. It is a complete local collection pipeline, not just a voting screen.
+          </p>
+
+          <div class="grid-2">
+            <div class="card">
+              <h3>Core pipeline</h3>
+              <p>Edit poll, save state, present poll, record vote, show results, return to poll, and export CSV.</p>
+            </div>
+            <div class="card">
+              <h3>Project shape</h3>
+              <p>No backend, no login, no browser, and no hidden data layer. Most logic lives in <code>MainActivity.kt</code> with one XML root layout.</p>
+            </div>
+          </div>
+
+          <figure class="figure">
+            <img src="./assets/app_flow.png" alt="Flow diagram showing participant, results, and admin screens." />
+            <figcaption>
+              The pipeline has two connected flows: an admin flow for editing and saving the poll, and a participant flow for voting and results.
+            </figcaption>
+          </figure>
+
+          <div class="callout">
+            <strong>Source of truth</strong>
+            <p>The UI is not the source of truth. <code>pollState</code> is the source of truth, and the UI is rendered from that state.</p>
+          </div>
+        </section>
+
+        <section id="setup">
+          <p class="section-kicker">02. Environment</p>
+          <h2>Environment setup</h2>
+          <p class="intro">
+            Get one successful run before editing code.
+          </p>
+
+          <div class="mini-steps">
+            <div class="step">
+              <div class="step-num">1</div>
+              <div>
+                <h3>Open the project root</h3>
+                <p>Open <code>QuickPollNativeAndroid</code> in Android Studio, not the <code>app</code> folder by itself.</p>
+              </div>
+            </div>
+            <div class="step">
+              <div class="step-num">2</div>
+              <div>
+                <h3>Wait for Gradle Sync</h3>
+                <p>Install SDK Platform 34 if Android Studio prompts you, then wait for the sync to finish cleanly.</p>
+              </div>
+            </div>
+            <div class="step">
+              <div class="step-num">3</div>
+              <div>
+                <h3>Run once before editing</h3>
+                <p>Use an emulator or tablet and confirm the starter app launches.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="callout">
+            <strong>Tooling snapshot</strong>
+            <p>Gradle 8.13, Android Gradle Plugin 8.13.2, Kotlin 1.9.22, <code>compileSdk 34</code>, <code>minSdk 24</code>, Java target 17.</p>
+          </div>
+        </section>
+
+        <section id="roadmap">
+          <p class="section-kicker">03. Sequence</p>
+          <h2>Local poll state machine</h2>
+          <p class="intro">
+            Use this state machine to explain what the app is doing before going into files.
+          </p>
+
+          <figure class="figure">
+            <img src="./assets/roadmap.png" alt="Six-step roadmap from project config to export and polish." />
+            <figcaption>
+              Project config → UI shell → state → interaction → persistence → export and polish.
+            </figcaption>
+          </figure>
+
+          <ol>
+            <li><strong>Edit poll:</strong> update title, prompt, options, and theme in the admin screen.</li>
+            <li><strong>Save state:</strong> write the current <code>pollState</code> to SharedPreferences as JSON.</li>
+            <li><strong>Present poll:</strong> render the participant screen from the saved state.</li>
+            <li><strong>Record vote:</strong> increment the selected option inside <code>pollState</code>.</li>
+            <li><strong>Show results:</strong> render counts and percentages from state.</li>
+            <li><strong>Return to poll:</strong> use a countdown to switch back to the participant screen.</li>
+            <li><strong>Export CSV:</strong> generate a local file and optionally share it.</li>
+          </ol>
+        </section>
+
+        <section id="files">
+          <p class="section-kicker">04. Module 1</p>
+          <h2>Project and resource structure</h2>
+          <p class="intro">
+            Start by separating project-level Gradle files from the <code>app/</code> module, then map the main Android components inside <code>app/src/main/</code>.
+          </p>
+
+          <div class="grid-2">
+            <div class="card">
+              <h3>Project root</h3>
+              <p><code>build.gradle.kts</code>, <code>settings.gradle.kts</code>, and <code>gradle.properties</code> define plugins, repositories, and global build settings for the whole project.</p>
+            </div>
+            <div class="card">
+              <h3><code>app/</code> module</h3>
+              <p><code>app/build.gradle.kts</code> and everything under <code>app/src/main/</code> define the Android application itself: manifest, Kotlin code, layouts, strings, and drawables.</p>
+            </div>
+          </div>
+
+          <pre><code>QuickPollNativeAndroid/
+├── build.gradle.kts          project-level plugin setup
+├── settings.gradle.kts       modules and repositories
+├── gradle.properties         global Gradle flags
+└── app/
+    ├── build.gradle.kts      app-level Android config
+    └── src/main/
+        ├── AndroidManifest.xml
+        ├── java/.../MainActivity.kt
+        └── res/
+            ├── layout/
+            ├── values/
+            └── drawable/</code></pre>
+
+          <div class="grid-2">
+            <div class="stack">
+              <div class="card">
+                <h3><code>app/build.gradle.kts</code></h3>
+                <p>App configuration, SDK levels, and dependencies.</p>
+              </div>
+              <div class="card">
+                <h3><code>AndroidManifest.xml</code></h3>
+                <p>Launcher activity and app theme.</p>
+              </div>
+              <div class="card">
+                <h3><code>strings.xml</code></h3>
+                <p>Poll labels, prompts, and status text.</p>
+              </div>
+            </div>
+            <div class="stack">
+              <div class="card">
+                <h3><code>activity_main.xml</code></h3>
+                <p>The three screen containers and the hidden admin hotspot.</p>
+              </div>
+              <div class="card">
+                <h3><code>MainActivity.kt</code></h3>
+                <p>State, events, rendering, and local persistence.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="grid-3">
+            <div class="card">
+              <h3>Manifest</h3>
+              <p><code>AndroidManifest.xml</code> tells Android which activity launches first and which theme the app uses.</p>
+            </div>
+            <div class="card">
+              <h3>Code</h3>
+              <p><code>MainActivity.kt</code> contains behavior: view binding, event handling, rendering, and local save/load.</p>
+            </div>
+            <div class="card">
+              <h3>Resources</h3>
+              <p><code>res/layout</code> holds UI XML, <code>res/values</code> holds strings and themes, and <code>res/drawable</code> holds reusable visual styles.</p>
+            </div>
+          </div>
+
+          <figure class="figure">
+            <img src="./assets/project_tree.png" alt="Project tree view of the main Android files." />
+            <figcaption>
+              Read the project from the top down: root Gradle files first, then the <code>app/</code> module, then manifest, code, and resources.
+            </figcaption>
+          </figure>
+
+          <figure class="figure">
+            <img src="./assets/architecture.png" alt="Simple architecture diagram linking layouts, MainActivity, poll state, and local storage." />
+            <figcaption>
+              XML layouts feed the activity, the activity updates poll state, and state is persisted locally.
+            </figcaption>
+          </figure>
+
+          <div class="grid-2">
+            <div class="card">
+              <h3>Expected behavior</h3>
+              <p>The project opens in Android Studio, Gradle sync completes, and the app module builds without requiring any external service.</p>
+            </div>
+            <div class="card">
+              <h3>Common mistakes</h3>
+              <p>Opening the <code>app</code> folder instead of the project root, editing the wrong Gradle file, or mixing up manifest, resources, and Kotlin code.</p>
+            </div>
+          </div>
+
+          <div class="callout">
+            <strong>Mini checkpoint</strong>
+            <p>Identify which file controls plugins, which file launches the app, and which folder contains layouts and strings.</p>
+          </div>
+        </section>
+
+        <section id="config">
+          <p class="section-kicker">05. Module 2</p>
+          <h2>XML UI composition</h2>
+          <p class="intro">
+            The app uses one layout file with three screen states and smaller XML components for repeated UI.
+          </p>
+
+          <div class="grid-2">
+            <div class="card">
+              <h3>Structure</h3>
+              <p><code>activity_main.xml</code> contains <code>adminScreen</code>, <code>participantScreen</code>, and <code>resultsScreen</code> inside one root container.</p>
+            </div>
+            <div class="card">
+              <h3>Expected behavior</h3>
+              <p>The app switches between admin, participant, and results without leaving <code>MainActivity</code>.</p>
+            </div>
+          </div>
+
+          <pre><code>&lt;FrameLayout ...&gt;
+    &lt;ScrollView android:id="@+id/adminScreen" ... /&gt;
+    &lt;LinearLayout android:id="@+id/participantScreen" ... /&gt;
+    &lt;LinearLayout android:id="@+id/resultsScreen" ... /&gt;
+    &lt;View android:id="@+id/hiddenAdminHotspot" ... /&gt;
+&lt;/FrameLayout&gt;</code></pre>
+
+          <figure class="figure">
+            <img src="./assets/activity_main.png" alt="Screenshot of the activity_main.xml file." />
+            <figcaption>
+              One root layout contains all three screen states.
+            </figcaption>
+          </figure>
+
+          <div class="grid-2">
+            <div class="card">
+              <h3>Common mistakes</h3>
+              <p>Trying to create a new activity for each screen, or assuming visible text in XML is the source of truth instead of state in Kotlin.</p>
+            </div>
+            <div class="card">
+              <h3>Component files</h3>
+              <p>Repeated UI is split into smaller XML files such as <code>item_vote_option.xml</code> and <code>item_result_card.xml</code>.</p>
+            </div>
+          </div>
+
+          <div class="callout">
+            <strong>Mini checkpoint</strong>
+            <p>Locate the three screen containers in <code>activity_main.xml</code> and identify which one is initially visible.</p>
+          </div>
+        </section>
+
+        <section id="state">
+          <p class="section-kicker">06. Module 3</p>
+          <h2>PollState and PollOption</h2>
+          <p class="intro">
+            These objects define the app state. They are the source of truth for rendering and persistence.
+          </p>
+
+          <div class="grid-2">
+            <div class="card">
+              <h3>Definition</h3>
+              <p><code>PollState</code> stores the title, prompt, and options. <code>PollOption</code> stores ID, label, image URI, and vote count.</p>
+            </div>
+            <div class="card">
+              <h3>Expected behavior</h3>
+              <p>Changing <code>pollState</code> changes what is rendered on the admin, participant, and results screens.</p>
+            </div>
+          </div>
+
+          <pre><code>data class PollState(
+    val title: String,
+    val prompt: String,
+    val options: List&lt;PollOption&gt;
+)
+
+data class PollOption(
+    val id: String,
+    val label: String,
+    val imageUri: String? = null,
+    val votes: Int
+)</code></pre>
+
+          <div class="grid-2">
+            <div class="card">
+              <h3>Common mistakes</h3>
+              <p>Treating the text currently visible in an EditText or TextView as the real data instead of reading from and writing to state.</p>
+            </div>
+            <div class="card">
+              <h3>Source of truth</h3>
+              <p>The UI is not the source of truth. <code>pollState</code> is the source of truth.</p>
+            </div>
+          </div>
+
+          <div class="callout">
+            <strong>Mini checkpoint</strong>
+            <p>Point to one field in <code>PollState</code> and explain where it appears in the UI and where it appears in exported output.</p>
+          </div>
+        </section>
+
+        <section id="interaction">
+          <p class="section-kicker">07. Module 4</p>
+          <h2>Render UI from state and handle events</h2>
+          <p class="intro">
+            Rendering and event handling are the core execution model of the app.
+          </p>
+
+          <div class="grid-2">
+            <div class="card">
+              <h3>Rendering</h3>
+              <p><code>renderAdminEditor()</code>, <code>renderParticipantPoll()</code>, and <code>renderResults()</code> redraw each screen from the current state.</p>
+            </div>
+            <div class="card">
+              <h3>Expected behavior</h3>
+              <p>Saving a poll updates the participant screen, tapping a vote updates the results screen, and screen visibility changes reflect the current step in the pipeline.</p>
+            </div>
+          </div>
+
+          <pre><code>private fun recordVote(optionId: String) {
+    pollState = pollState.copy(
+        options = pollState.options.map { option ->
+            if (option.id == optionId) option.copy(votes = option.votes + 1) else option
+        }
+    )
+    lastSelectedOptionId = optionId
+    persistPollState()
+    renderSummary()
+    renderResults()
+    showResultsScreen()
+}</code></pre>
+
+          <figure class="figure">
+            <img src="./assets/mainactivity_vote.png" alt="Screenshot of recordVote and screen switching code in MainActivity.kt." />
+            <figcaption>
+              Event-driven updates change state first, then re-render the relevant screen.
+            </figcaption>
+          </figure>
+
+          <div class="grid-2">
+            <div class="card">
+              <h3>Methods</h3>
+              <p><code>bindViews()</code>, <code>setupButtons()</code>, <code>renderAll()</code>, <code>recordVote()</code>, <code>showAdminScreen()</code>, <code>showParticipantScreen()</code>, and <code>showResultsScreen()</code>.</p>
+            </div>
+            <div class="card">
+              <h3>Common mistakes</h3>
+              <p>Editing only a view, forgetting to persist after a state change, or not rerendering after state updates.</p>
+            </div>
+          </div>
+
+          <div class="callout">
+            <strong>Mini checkpoint</strong>
+            <p>Explain what <code>recordVote()</code> changes in state and which render functions must run after it.</p>
+          </div>
+        </section>
+
+        <section id="countdown">
+          <p class="section-kicker">08. Module 5</p>
+          <h2>Results countdown with Handler and Runnable</h2>
+          <p class="intro">
+            The results screen is a timed transition, not a terminal state.
+          </p>
+
+          <div class="grid-2">
+            <div class="card">
+              <h3>Implementation</h3>
+              <p>A <code>Handler</code> and <code>Runnable</code> update the countdown text and return the app to the participant screen automatically.</p>
+            </div>
+            <div class="card">
+              <h3>Expected behavior</h3>
+              <p>The results screen appears after a vote, shows a short countdown, then switches back to the participant screen.</p>
+            </div>
+          </div>
+
+          <pre><code>private val resultsCountdownRunnable = object : Runnable {
+    override fun run() {
+        countdownText.text = getString(R.string.results_countdown_format, resultsCountdownValue)
+        if (resultsCountdownValue &lt;= 0) {
+            showParticipantScreen()
+        } else {
+            resultsCountdownValue -= 1
+            handler.postDelayed(this, 1000L)
+        }
+    }
+}</code></pre>
+
+          <div class="grid-2">
+            <div class="card">
+              <h3>Common mistakes</h3>
+              <p>Forgetting to remove callbacks when switching screens or destroying the activity, which can leave stale countdown behavior running.</p>
+            </div>
+            <div class="card">
+              <h3>Mini checkpoint</h3>
+              <p>Explain what condition causes the countdown to stop and which screen becomes visible next.</p>
+            </div>
+          </div>
+        </section>
+
+        <section id="export">
+          <p class="section-kicker">09. Module 6</p>
+          <h2>CSV export with MediaStore and share intent</h2>
+          <p class="intro">
+            Export is part of the local collection pipeline because the app produces a file after collecting votes.
+          </p>
+
+          <div class="grid-2">
+            <div class="card">
+              <h3>Implementation</h3>
+              <p>The app builds CSV text from <code>pollState</code>, writes it to Downloads with <code>MediaStore</code>, and can pass it to Android sharing with an intent.</p>
+            </div>
+            <div class="card">
+              <h3>Expected behavior</h3>
+              <p>The app saves a CSV file to Downloads/QuickPoll and optionally opens the Android share sheet with that file attached.</p>
+            </div>
+          </div>
+
+          <pre><code>private fun shareCsv(uri: Uri) {
+    val shareIntent = Intent(Intent.ACTION_SEND).apply {
+        type = "text/csv"
+        putExtra(Intent.EXTRA_STREAM, uri)
+        addFlags(Intent.FLAG_GRANT_READ_URI_PERMISSION)
+    }
+    startActivity(Intent.createChooser(shareIntent, getString(R.string.share_csv)))
+}</code></pre>
+
+          <div class="grid-2">
+            <div class="card">
+              <h3>Common mistakes</h3>
+              <p>Building CSV from UI text instead of state, not checking the saved URI, or forgetting read permission flags when sharing.</p>
+            </div>
+            <div class="card">
+              <h3>Mini checkpoint</h3>
+              <p>List which fields in <code>pollState</code> and <code>PollOption</code> are expected to appear in exported CSV.</p>
+            </div>
+          </div>
+        </section>
+
+        <section id="build-demo">
+          <p class="section-kicker">10. Runtime</p>
+          <h2>Runtime sequence</h2>
+          <p class="intro">
+            This sequence covers the first complete version of the app.
+          </p>
+
+          <ol>
+            <li>Launch the app and confirm the participant screen appears.</li>
+            <li>Swipe from the right edge to open the admin screen.</li>
+            <li>Save a new title, prompt, and at least two options.</li>
+            <li>Tap one option and land on the results screen.</li>
+            <li>Watch the countdown return the app to the poll.</li>
+          </ol>
+
+          <div class="gallery">
+            <figure>
+              <img src="./assets/participant_mock.png" alt="Participant screen mock." />
+              <figcaption>Participant screen: title, prompt, and large tap targets.</figcaption>
+            </figure>
+            <figure>
+              <img src="./assets/admin_mock.png" alt="Admin screen mock." />
+              <figcaption>Admin screen: create the poll, change the theme, then save.</figcaption>
+            </figure>
+            <figure>
+              <img src="./assets/results_mock.png" alt="Results screen mock." />
+              <figcaption>Results screen: totals, percentages, and a short auto-return.</figcaption>
+            </figure>
+          </div>
+
+          <div class="callout">
+            <strong>Verification</strong>
+            <p>Sync succeeds, first run works, admin can create a poll, participant can vote, results show percentages, and state survives restart.</p>
+          </div>
+        </section>
+
+        <section id="next-steps">
+          <p class="section-kicker">11. Verification</p>
+          <h2>Build verification</h2>
+          <p class="intro">
+            The current project builds locally and can be used as the baseline for the modules above.
+          </p>
+          <figure class="figure">
+            <img src="./assets/gradle_build.png" alt="Terminal screenshot showing a successful app assembleDebug build." />
+            <figcaption>
+              The current project built successfully with <code>:app:assembleDebug</code>.
+            </figcaption>
+          </figure>
+
+        </section>
+      </article>
+    </div>
+  </div>
+
+  <script>
+    const sections = [...document.querySelectorAll("article section[id]")];
+    const tocLinks = [...document.querySelectorAll(".toc a")];
+
+    function updateActiveSection() {
+      const marker = window.scrollY + 140;
+      let activeId = sections[0]?.id;
+      for (const section of sections) {
+        if (section.offsetTop <= marker) activeId = section.id;
+      }
+      tocLinks.forEach((link) => {
+        link.classList.toggle("active", link.getAttribute("href") === "#" + activeId);
+      });
+    }
+
+    function onScroll() {
+      updateActiveSection();
+    }
+
+    document.addEventListener("scroll", onScroll, { passive: true });
+    window.addEventListener("load", onScroll);
+  </script>
+</body>
+</html>

@@ -1,0 +1,70 @@
+[
+    {
+        "merged": "com.local.quickpollnative.app-merged_res-31:/layout_activity_main.xml.flat",
+        "source": "com.local.quickpollnative.app-main-33:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.local.quickpollnative.app-merged_res-31:/drawable_bg_result_card.xml.flat",
+        "source": "com.local.quickpollnative.app-main-33:/drawable/bg_result_card.xml"
+    },
+    {
+        "merged": "com.local.quickpollnative.app-merged_res-31:/drawable_bg_result_card_selected.xml.flat",
+        "source": "com.local.quickpollnative.app-main-33:/drawable/bg_result_card_selected.xml"
+    },
+    {
+        "merged": "com.local.quickpollnative.app-merged_res-31:/drawable_bg_result_fill.xml.flat",
+        "source": "com.local.quickpollnative.app-main-33:/drawable/bg_result_fill.xml"
+    },
+    {
+        "merged": "com.local.quickpollnative.app-merged_res-31:/drawable_bg_selected_badge.xml.flat",
+        "source": "com.local.quickpollnative.app-main-33:/drawable/bg_selected_badge.xml"
+    },
+    {
+        "merged": "com.local.quickpollnative.app-merged_res-31:/layout_item_option_editor.xml.flat",
+        "source": "com.local.quickpollnative.app-main-33:/layout/item_option_editor.xml"
+    },
+    {
+        "merged": "com.local.quickpollnative.app-merged_res-31:/layout_item_vote_option.xml.flat",
+        "source": "com.local.quickpollnative.app-main-33:/layout/item_vote_option.xml"
+    },
+    {
+        "merged": "com.local.quickpollnative.app-merged_res-31:/drawable_bg_primary_button.xml.flat",
+        "source": "com.local.quickpollnative.app-main-33:/drawable/bg_primary_button.xml"
+    },
+    {
+        "merged": "com.local.quickpollnative.app-merged_res-31:/drawable_bg_vote_label_scrim.xml.flat",
+        "source": "com.local.quickpollnative.app-main-33:/drawable/bg_vote_label_scrim.xml"
+    },
+    {
+        "merged": "com.local.quickpollnative.app-merged_res-31:/drawable_bg_field.xml.flat",
+        "source": "com.local.quickpollnative.app-main-33:/drawable/bg_field.xml"
+    },
+    {
+        "merged": "com.local.quickpollnative.app-merged_res-31:/drawable_bg_vote_option.xml.flat",
+        "source": "com.local.quickpollnative.app-main-33:/drawable/bg_vote_option.xml"
+    },
+    {
+        "merged": "com.local.quickpollnative.app-merged_res-31:/layout_item_result_card.xml.flat",
+        "source": "com.local.quickpollnative.app-main-33:/layout/item_result_card.xml"
+    },
+    {
+        "merged": "com.local.quickpollnative.app-merged_res-31:/drawable_bg_result_track.xml.flat",
+        "source": "com.local.quickpollnative.app-main-33:/drawable/bg_result_track.xml"
+    },
+    {
+        "merged": "com.local.quickpollnative.app-merged_res-31:/drawable_bg_secondary_button.xml.flat",
+        "source": "com.local.quickpollnative.app-main-33:/drawable/bg_secondary_button.xml"
+    },
+    {
+        "merged": "com.local.quickpollnative.app-merged_res-31:/drawable_bg_image_placeholder.xml.flat",
+        "source": "com.local.quickpollnative.app-main-33:/drawable/bg_image_placeholder.xml"
+    },
+    {
+        "merged": "com.local.quickpollnative.app-merged_res-31:/drawable_bg_status_pill.xml.flat",
+        "source": "com.local.quickpollnative.app-main-33:/drawable/bg_status_pill.xml"
+    },
+    {
+        "merged": "com.local.quickpollnative.app-merged_res-31:/drawable_bg_image_frame.xml.flat",
+        "source": "com.local.quickpollnative.app-main-33:/drawable/bg_image_frame.xml"
+    }
+]
